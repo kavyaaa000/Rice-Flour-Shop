@@ -1,0 +1,136 @@
+.myorders-page {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 16px;
+  min-height: 100vh;
+}
+
+.myorders-summary {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.summary-card {
+  flex: 1;
+  background: linear-gradient(135deg, #0072ff, #00c6ff);
+  color: #fff;
+  border-radius: 18px;
+  padding: 16px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.summary-label {
+  display: block;
+  font-size: 13px;
+  opacity: 0.9;
+  margin-bottom: 6px;
+}
+
+.summary-value {
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.myorders-loading {
+  text-align: center;
+  color: #666;
+  padding: 24px;
+}
+
+.myorders-empty-card {
+  text-align: center;
+  background: #f3faff;
+  border-radius: 20px;
+  padding: 32px 20px;
+  color: #333;
+}
+
+.myorders-empty-card p {
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.orders-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.order-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eef2f7;
+}
+
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 2px solid #f1f5f9;
+}
+
+.order-id {
+  font-weight: 800;
+  color: #0072ff;
+}
+
+.order-status {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.order-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #333;
+}
+
+.order-row span:first-child {
+  color: #666;
+  font-weight: 600;
+}
+
+.order-row.discount span:last-child {
+  color: #2c5f2d;
+  font-weight: 700;
+}
+
+.order-row.muted {
+  font-size: 12px;
+  color: #999;
+}
+
+.btn-cancel-order {
+  margin-top: 14px;
+  width: 100%;
+  padding: 10px;
+  background: #fff5f5;
+  color: #e53e3e;
+  border: 2px solid #fed7d7;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-cancel-order:hover {
+  background: #fed7d7;
+}
+
+.btn-cancel-order:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
